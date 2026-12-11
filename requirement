@@ -1,0 +1,12 @@
+Problem Statement — FlowOPS
+
+Let say we have router serving list of devices , router might be down due to various reasons such as hardware failure, software bugs, or configuration issues. When the router goes down, it generates operational incidents and error reports that need to be addressed promptly to restore network functionality.
+
+As a system, we receive operational incidents and error reports in form of query from customer in plain language. These reports often contain inconsistent error descriptions, while the knowledge required to diagnose and resolve them is scattered across documents, tickets, and existing procedures.
+
+The challenge is to build a centralized, AI-powered FlowOps Automation Platform that automatically understands customer query from incoming events, identifies, categorizes the relevant error, retrieves or proposes the appropriate resolution in terms of set of instruction call it playbook, and guides or executes the remediation process with human approval wherever necessary.
+
+The platform must ensure controlled execution, human oversight for uncertain or risky actions, outcome verification, and a complete audit trail—reducing manual troubleshooting effort while improving resolution speed, consistency, and knowledge reuse.
+
+Before writing any code brainstorm and design the architecture of the system. 
+ 
